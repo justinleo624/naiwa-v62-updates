@@ -68,7 +68,7 @@ jobs:
         run: |
           set -euo pipefail
           curl --fail --silent --show-error --location --retry 2 --max-time 30 \
-            --proto '=https' --proto-redir '=https' 'https://hipostoffice.com/' \
+            --proto '=https' --proto-redir '=https' 'https://hipostoffice.com/naiwa/' \
             -o "$RUNNER_TEMP/home.html"
           grep -F '<strong>Beta.5</strong>' "$RUNNER_TEMP/home.html" > /dev/null
           grep -F 'releases/download/v0.6.2-beta.5/' "$RUNNER_TEMP/home.html" > /dev/null
