@@ -3,30 +3,41 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#f9f7fc">
-  <meta name="description" content="下载 UDo 安卓安装包，查看可用平台和系统要求。与同班同学一起安排作业、打卡和截止日期。">
+  <meta name="theme-color" content="#f9f8f3">
+  <title>UDo · 同班同学的课堂手账</title>
+  <meta name="description" content="UDo 帮助华科同学按课程建立课堂，共同确认作业，查看打卡和截止日期。了解 UDo 并选择 Android 或 iOS 版本。">
   <link rel="canonical" href="https://hipostoffice.com/">
   <link rel="icon" href="/udo-icon.png">
-  <link rel="stylesheet" href="/udo-download.css">
-  <title>下载 UDo · 官方安装包</title>
+  <link rel="stylesheet" href="/udo-campus.css">
 </head>
 <body>
-  <header class="bar"><div class="brand"><img src="/udo-icon.png" width="38" height="38" alt="">UDo</div><span>官方下载</span></header>
-  <main>
-    <section class="hero">
-      <div class="intro">
-        <h1>下载 <span>UDo</span></h1>
-        <p>与同班同学一起安排作业、打卡和截止日期。</p>
-        <a class="primary" href="/downloads/UDo-0.5.2.apk" download><span aria-hidden="true">↓</span> 下载 Android 安装包</a>
-        <small>v0.5.2 <i>·</i> APK <i>·</i> 1.44 MB <i>·</i> Android 8.0 及以上</small>
-      </div>
-      <div class="art" aria-hidden="true"><div class="paper"></div><img class="book math" src="/udo-art/BookMa.png" alt=""><img class="book english" src="/udo-art/BookEn.png" alt=""><img class="book cs" src="/udo-art/BookCs.png" alt=""><div class="sticker">✓</div></div>
-    </section>
-    <section class="platforms">
-      <h2>其他平台</h2>
-      <div class="platform"><div class="phone" aria-hidden="true"></div><div><h3>iOS</h3><p>iPhone 版暂未开放公开下载。</p></div></div>
-    </section>
-  </main>
-  <footer><strong>UDo</strong><a href="/naiwa/">奶蛙邮局</a></footer>
-</body>
-</html>
+<header class="mast wrap">
+  <a href="/" class="word" aria-label="UDo 首页"><img src="/udo-icon.png" width="34" height="34" alt="">UDo</a>
+  <nav aria-label="主页导航"><a href="#features">应用介绍</a><a class="nav-download" href="#get">获取 UDo</a></nav>
+</header>
+<main>
+<section class="hero wrap">
+  <div class="lead">
+    <p class="kicker">大学生课堂协作应用</p>
+    <h1>这个班的作业，<br><em>一起记。</em></h1>
+    <p class="dek">UDo 是一本同班同学共用的课堂手账。把老师布置的作业、每天的打卡和下次提交的时间，按课程记在一起。</p>
+    <div class="actions"><a class="button" href="/downloads/UDo-0.5.2.apk" download>下载 Android 版</a><a class="outline" href="#ios">iOS 安装说明</a></div>
+  </div>
+  <figure><img fetchpriority="high" width="1448" height="1086" src="/udo-art/study-desk.webp" alt="午后书桌上的紫色 UDo 笔记本、自动铅笔与方格纸"></figure>
+</section>
+<section class="features wrap" id="features">
+  <h2>从一门课，到每一天。</h2>
+  <div class="grid">
+    <article><div class="sample books" aria-hidden="true"><img src="/udo-art/BookEn.png" alt=""><img src="/udo-art/BookCs.png" alt=""><img src="/udo-art/BookMa.png" alt=""></div><h3>先找到你的班</h3><p>用华科校邮箱注册，选一门课，和同班同学相互确认。后来加入的同学也可以用邀请码找到课堂。</p></article>
+    <article><div class="sample vote" aria-hidden="true"><div class="slip"><span>课堂提议</span><b>习题交到哪一天？</b><div><i>✓ 同意</i><i>有异议</i></div></div></div><h3>把作业商量清楚</h3><p>同学可以补上作业要求和截止时间，再交给课堂投票。通过后，大家看到同一份任务。</p></article>
+    <article><div class="sample agenda" aria-hidden="true"><div class="schedule"><strong>周四</strong><span>英语听力打卡</span><strong>周五</strong><span>提交高数习题</span></div></div><h3>按自己的节奏完成</h3><p>打开日历就能看到哪天要交什么。为自己设置提醒，做完一项就勾掉一项。</p></article>
+  </div>
+</section>
+<section class="get" id="get"><div class="wrap"><h2>把 UDo 带进课堂。</h2>
+  <div class="platforms">
+    <article><h3>Android</h3><p>Android 8.0 及以上<br>版本 0.5.2 · APK · 1.44 MB</p><a class="button" href="/downloads/UDo-0.5.2.apk" download>下载安装包</a></article>
+    <article id="ios"><h3>iOS</h3><p>原生版支持 iOS 17 及以上。已有工程的同学，可用 Mac 上的 Xcode 配置开发团队签名并安装到 iPhone。</p><a class="outline" href="https://udo-production-7f2c8c8e.up.railway.app/">在 Safari 中使用网页版</a></article>
+  </div>
+</div></section>
+</main><footer class="wrap"><b>UDo</b><a href="/naiwa/">奶蛙邮局</a></footer>
+</body></html>
